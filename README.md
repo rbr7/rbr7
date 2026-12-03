@@ -1,7 +1,7 @@
 <h1 align="center">Rohan Bhukar, MS</h1>
 <p align="center">
   <strong>AI Scientist · Computational Biology · Translational Science</strong><br>
-  Multimodal Biological Reasoning · Foundation Models · Neuroscience · Therapeutic Discovery
+  Multimodal Biological Reasoning · Foundation Models · Neuroscience · Rare Disease · Therapeutic Discovery
 </p>
 <p align="center">
   Massachusetts General Hospital / Mass General Brigham · Harvard Medical School · Broad Institute of MIT and Harvard<br>
