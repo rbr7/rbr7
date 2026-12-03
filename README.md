@@ -16,7 +16,7 @@
 
 ## About me
 
-I build **AI systems that reason across molecular, cellular, experimental and clinical evidence** to accelerate biological discovery and precision therapeutics. My work combines computational biology, human genetics, neuroscience and scientific machine learning, with an emphasis on rare and progressive diseases, including ALS, FTD and Alzheimer's disease.
+I build **AI systems that reason across molecular, cellular, experimental and clinical evidence** to accelerate biological discovery and precision therapeutics. My work combines computational biology, human genetics, neuroscience and scientific machine learning, with an emphasis on rare and progressive diseases, neurodegeneration, including ALS, HD, Parkinson's disease, FTD, LATE and Alzheimer's disease.
 
 Across MGH, Harvard Medical School and Broad, I lead and contribute to interdisciplinary research spanning biological foundation models, virtual cells, functional genomics, scientific agent evaluation and translational pharmacology. I am particularly interested in the transition from predictive AI to systems that can propose hypotheses, interrogate experimental evidence, recognize uncertainty and inform the next scientific decision.
 
