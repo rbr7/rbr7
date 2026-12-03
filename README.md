@@ -22,7 +22,7 @@ Across MGH, Harvard Medical School and Broad, I lead and contribute to interdisc
 
 My approach connects **scientific rigor with scalable engineering**: reproducible reference analyses, leakage-safe validation, experimental design, mechanistic interpretation, and cloud/HPC infrastructure that supports real research workflows.
 
-**Research interests:** AI for science · multimodal foundation models · scientific agents and evaluations · virtual cells · rare disease biology · neurodegeneration · genetic medicines · systems pharmacology · causal therapeutic discovery.
+**Research interests:** AI for science · multimodal foundation models · scientific agents and evaluations · virtual cells · rare disease biology · neurodegeneration · genetic medicines · systems pharmacology · causal therapeutic discovery · causal inference and electronic health records.
 
 ## Current research and scientific leadership
 
