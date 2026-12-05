@@ -30,24 +30,8 @@ My approach connects **scientific rigor with scalable engineering**: reproducibl
 | --- | --- | --- |
 | Massachusetts General Hospital / MGB | Senior Data Scientist, Neuroscience & Applied AI · Full-time · Jan 2025–present | Biological foundation models, clinical AI, neurodegeneration and therapeutic discovery |
 | Broad Institute of MIT and Harvard | Staff Scientist, ML4H & Applied AI · Part-time · May 2026–present | Virtual cells, ALS target discovery and multimodal rare disease modeling |
-| Harvard Medical School — HiTS & Laboratory of Systems Pharmacology | Staff Data Scientist · Part-time · Feb 2025–present | Systems pharmacology, spatial biology, inflammatory mechanisms and translational AI |
+| Harvard Medical School : HiTS & Laboratory of Systems Pharmacology | Staff Data Scientist · Part-time · Feb 2025–present | Systems pharmacology, spatial biology, inflammatory mechanisms and translational AI |
 
-### Selected research programs
-
-| Program | Scientific objective and contribution |
-| --- | --- |
-| **RxFM — Multimodal Therapeutic Foundation Model** | Lead computational scientist and project owner (NAIRR250373). Integrate multi-omics, clinical trajectories and drug perturbations for ALS therapeutic discovery, patient stratification and mechanistic target prioritization. Supported by a $2.4M Microsoft-backed NAIRR/Azure Grand Challenge resource award. |
-| **Longitude Prize on ALS — Virtual Cells & Target Discovery** | Multi-omics sub-team lead within one of 20 global Discovery Award-winning teams. Develop virtual cell models using optical pooled screening, genetic/drug perturbations and single-cell data across FUS, C9orf72 and sporadic ALS. [Discovery Award teams](https://als.longitudeprize.org/discovery-award-teams). |
-| **CLIO — Longitudinal Clinical Intelligence** | Develop uncertainty-calibrated, LLM-informed Bayesian methods to reconstruct item-level ALSFRS-R trajectories from clinical notes and longitudinal biomedical evidence; assess reference-label agreement, missingness and cross-cohort generalization. |
-| **AI for Alzheimer's — Translational Target Discovery** | MGH Data Science Lead supporting the MGB collaboration with the Institute for Protein Design at UW; integrate experimental screens, molecular biomarkers, imaging and clinical evidence for therapeutic discovery. [Initiative](https://openaifoundation.org/news/ai-for-alzheimers). |
-| **RNA Therapeutics & TDP-43 Proteinopathies** | Investigate cryptic splicing, transposable elements, A-to-I RNA editing, dsRNA-mediated innate immunity and RNA therapeutic rescue using functional genomics, iPSC-derived neurons and quantitative neuropathology. |
-| **TRIALS-SP / DRIAD-SP — Drug Repurposing** | Integrate disease transcriptomics, drug perturbation signatures and clinical progression for evidence-based therapeutic prioritization and cross-cohort validation. |
-| **Neural Circuits & Selective Neuronal Vulnerability** | Investigate disease-associated molecular and neurophysiological changes using single-cell/spatial omics, electrophysiology, calcium imaging, EEG and behavioral data, with attention to artifacts and statistical confounding. |
-| **Systems Pharmacology & Spatial Tissue Biology** | Integrate CyCIF, Visium HD, GeoMx, single-cell profiling and optical imaging to investigate cell states, inflammatory pathways, target engagement and therapeutic response. |
-| **Longitudinal Olfactory Biomarkers** | Connect nasal brushing multi-omics, quantitative neuropathology, olfactory testing and clinical phenotypes to investigate neurodegeneration, aging and chemosensory dysfunction. |
-| **DRIAD-FL — Federated Clinical Learning** | Contribute privacy-preserving ML and causal inference methods for a six-site international collaboration across the US, UK and Israel, enabling analysis without centralizing sensitive healthcare data. |
-
-Research programs above include ongoing institutional collaborations; they are distinct from the public software repositories below. No patient-level data or restricted institutional code is shared here.
 
 ## Featured GitHub projects
 
