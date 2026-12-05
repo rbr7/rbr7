@@ -28,9 +28,9 @@ My approach connects **scientific rigor with scalable engineering**: reproducibl
 
 | Institution | Role | Research focus |
 | --- | --- | --- |
-| Massachusetts General Hospital / MGB | Senior Data Scientist, Neuroscience & Applied AI · Full-time · Jan 2025–present | Biological foundation models, clinical AI, neurodegeneration and therapeutic discovery |
-| Broad Institute of MIT and Harvard | Staff Scientist, ML4H & Applied AI · Part-time · May 2026–present | Virtual cells, ALS target discovery and multimodal rare disease modeling |
-| Harvard Medical School : HiTS & Laboratory of Systems Pharmacology | Staff Data Scientist · Part-time · Feb 2025–present | Systems pharmacology, spatial biology, inflammatory mechanisms and translational AI |
+| Massachusetts General Hospital / MGB | Senior Data Scientist, Neuroscience & Applied AI | Biological foundation models, clinical AI, neurodegeneration and therapeutic discovery |
+| Broad Institute of MIT and Harvard | Staff Scientist, ML4H & Applied AI | Virtual cells, ALS target discovery and multimodal rare disease modeling |
+| Harvard Medical School : HiTS & Laboratory of Systems Pharmacology | Staff Data Scientist | Systems pharmacology, spatial biology, inflammatory mechanisms and translational AI |
 
 
 ## Featured GitHub projects
