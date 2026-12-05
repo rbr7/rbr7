@@ -79,11 +79,11 @@ Research programs above include ongoing institutional collaborations; they are d
 | **Scientific AI & evaluation** | Multimodal foundation models, LLMs, RAG, agentic coding, tool use, expert-reference datasets, grading rubrics, agent failure analysis, uncertainty calibration, reproducibility, experimental troubleshooting |
 | **Machine learning & statistical inference** | PyTorch, scikit-learn, TensorFlow, transformers, VAEs, representation learning, Bayesian inference, survival analysis, active learning, SHAP, causal inference, longitudinal modeling |
 | **Functional genomics & multi-omics** | Bulk/sc/snRNA-seq, ATAC-seq, ChIP-seq, eCLIP, dsRNA-IP, Hi-C, WGS/WES, methylation, proteomics, metabolomics; Scanpy, Seurat, STAR, DESeq2 |
-| **Human & statistical genetics** | GWAS/PheWAS, multi-ancestry meta-analysis, PRS, Mendelian randomization, fine-mapping, colocalization, xQTLs, rare variants, CNV/SV analysis; GATK, PLINK, SAIGE/SAIGE-GPU |
+| **Human & statistical genetics** | GWAS/PheWAS, ,,, multi-ancestry meta-analysis, PRS, Mendelian randomization, fine-mapping, colocalization, xQTLs, rare variants, CNV/SV analysis; GATK, PLINK, SAIGE/SAIGE-GPU |
 | **Spatial biology & quantitative imaging** | Visium HD, GeoMx, CyCIF, immunofluorescence, quantitative neuropathology, optical pooled screening, CellProfiler |
-| **Computational neuroscience** | Electrophysiology, patch-clamp, MEA, Neuropixels, LFP, calcium imaging, EEG/sEEG, MRI/PET, behavioral data; MNE-Python, PyNWB, SpikeInterface, Suite2p |
+| **Computational neuroscience** | Electrophysiology, patch-clamp, MEA, Neuropixels, LFP, calcium imaging, EEG/sEEG, MRI, behavioral data; MNE-Python, PyNWB, SpikeInterface, Suite2p |
 | **Translational science** | Disease mechanisms, target validation, genetic medicines, drug repurposing, pharmacodynamics, perturbational biology, clinical phenotyping and therapeutic evidence assessment |
-| **Scientific software & engineering** | Python, R, SQL, Scala/Spark, Bash, Git, LangGraph, Claude Code, Codex, pytest, Docker, Kubernetes, Nextflow, Slurm, MLflow, AWS, GCP, Azure |
+| **Scientific software & engineering** | Python, R, SQL, Scala/Spark, Bash, Git, LangGraph, Claude Code, Codex, Docker, Kubernetes, Nextflow, Slurm, MLflow, AWS, GCP, Azure |
 
 <details>
 <summary><strong>Biomedical datasets and research resources</strong></summary>
@@ -97,46 +97,16 @@ Research programs above include ongoing institutional collaborations; they are d
 
 ## Selected publications and research outputs
 
-**814 citations · h-index 11** (Google Scholar, November 2026 snapshot).
-
-| Research area | Selected publication or output |
-| --- | --- |
-| Clinical AI | **Bhukar R**, et al. Recovering missing item-level ALSFRS-R trajectories from clinical notes. *Muscle & Nerve* (2026). |
-| Statistical genetics | Ruan Y, **Bhukar R**, et al. Leveraging genetic-ancestry continuum information to harmonize PRS for admixed populations. *The American Journal of Human Genetics* (2026). Co-first author. |
-| Precision medicine | Paruchuri K, **Bhukar R**, et al. Using Sex-Specific Polygenic Risk to Prognosticate CAD in Women. *Journal of the American Heart Association* (2024). Co-first author. |
-| Scientific computing | Rodriguez A, et al. (including **Bhukar R**). SAIGE-GPU for GWAS at scale. *Bioinformatics* 42(3), btag032 (2026). |
-| Therapeutic genomics | Small AM, et al. (including **Bhukar R**). Genomic and transcriptomic analyses of aortic stenosis enhance therapeutic target discovery and disease prediction. *Nature Genetics* 58, 57–66 (2026). |
-| Proteomics | Schuermans A, et al. (including **Bhukar R**). Integrative proteomic analyses across common cardiac diseases. *Nature Cardiovascular Research* (2024). |
-| Cardiovascular genetics | Schuermans A, et al. (including **Bhukar R**). Genetic associations of circulating cardiovascular proteins with gestational hypertension and preeclampsia. *JAMA Cardiology* (2024). |
-| Population genetics | Kachuri L, et al. PRIMED Consortium Methods Working Group contribution. [Principles and methods for transferring polygenic risk scores across global populations](https://www.nature.com/articles/s41576-023-00637-2). *Nature Reviews Genetics* (online 2023). |
-| Molecular and structural biology | Bajaj S, Dey D, **Bhukar R**, Kumar M, Banerjee M. [Non-enveloped virus entry: Structural determinants and mechanism of functioning of a viral lytic peptide](https://www.sciencedirect.com/science/article/abs/pii/S0022283616302145). *Journal of Molecular Biology* (2016). |
-
 Current manuscript work spans clinical AI, ALS/FTD mechanisms, RNA therapeutics, olfactory biomarkers of brain aging, AD proteomics, multi-trait genetics and neural circuit dysfunction.
 
 [Full publication profile on Google Scholar →](https://scholar.google.com/citations?user=6RGIV64AAAAJ&hl=en)
 
-## Scientific leadership and recognition
 
-- **ML4H 2026 Area Chair**; reviewer for ML4H and CHIL.
-- **$2.4M Microsoft-backed NAIRR/Azure Grand Challenge resource award** — RxFM project lead and owner.
-- **Longitude Prize on ALS** — multi-omics sub-team lead, Discovery Award-winning team.
-- **AI for Alzheimer's** — contributor to the MGH/MGB collaborative research initiative.
-- **ASHG** — Reviewer’s Choice Best Abstract (2023, 2024); platform presentation (2023).
-- **DREAM Challenge** — top-10 team; **Georgia Tech CRIDC** — conference chair (2021).
 
 <details>
 <summary><strong>Previous experience and education</strong></summary>
 
-| Institution | Role / training |
-| --- | --- |
-| Broad Institute | Computational Associate / Data Scientist II (2023–2024): population-scale human genetics, multi-omics, biobanks and scientific methods development |
-| Rang Technologies | Data Analyst (2024–2025): healthcare analytics and ML workflows |
-| NIMHD / NIH via ASRT Inc. | Bioinformatics Scientist / Data Scientist I (2022): genetic epidemiology, multi-omics and ML |
-| Bristol Myers Squibb | ML Methods Development Intern, Predictive Sciences (2021): graph-genome CNV/SV pipeline across 100+ multiple myeloma datasets |
-| Georgia Institute of Technology | MS, Bioinformatics (Data Science track), 2021; Computational Genomics Lab, graduate research and GATK open-source contributions |
-| Quadrical.ai | Data Scientist, founding team (2020): production ML, anomaly detection and scalable data engineering |
-| Elucidata | Data Analyst (2019): transcriptomic and biomedical analytics |
-| Indian Institute of Technology Roorkee | BTech, Biotechnology, 2016 |
+
 
 </details>
 
